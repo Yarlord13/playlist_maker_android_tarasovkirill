@@ -4,5 +4,4 @@
     <string name="playlists">Плейлисты</string>
     <string name="favorites">Избранное</string>
     <string name="settings">Настройки</string>
-    <string name="toast_button_pressed">Нажата кнопка \"%1$s\"</string>
 </resources>
