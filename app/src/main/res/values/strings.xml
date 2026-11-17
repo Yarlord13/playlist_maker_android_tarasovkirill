@@ -4,4 +4,7 @@
     <string name="playlists">Плейлисты</string>
     <string name="favorites">Избранное</string>
     <string name="settings">Настройки</string>
+    <string name="back">Назад</string>
+    <string name="playlists_stub">Здесь появятся ваши плейлисты</string>
+    <string name="favorites_stub">Здесь появятся избранные треки</string>
 </resources>

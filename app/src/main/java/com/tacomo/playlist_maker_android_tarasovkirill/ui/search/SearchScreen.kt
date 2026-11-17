@@ -1,0 +1,18 @@
+package com.tacomo.playlist_maker_android_tarasovkirill.ui.search
+
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.res.stringResource
+import com.tacomo.playlist_maker_android_tarasovkirill.R
+import com.tacomo.playlist_maker_android_tarasovkirill.ui.common.PlaylistTopBar
+import com.tacomo.playlist_maker_android_tarasovkirill.ui.common.ScreenScaffold
+
+@Composable
+fun SearchScreen(
+    onBackClick: () -> Unit,
+    modifier: Modifier = Modifier,
+) {
+    ScreenScaffold(modifier = modifier) {
+        PlaylistTopBar(title = stringResource(R.string.search), onBackClick = onBackClick)
+    }
+}
