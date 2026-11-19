@@ -14,5 +14,20 @@ fun SettingsScreen(
 ) {
     ScreenScaffold(modifier = modifier) {
         PlaylistTopBar(title = stringResource(R.string.settings), onBackClick = onBackClick)
+        SettingsActionItem(
+            title = stringResource(R.string.share_app),
+            iconRes = R.drawable.ic_share,
+            onClick = {},
+        )
+        SettingsActionItem(
+            title = stringResource(R.string.write_to_developers),
+            iconRes = R.drawable.ic_support,
+            onClick = {},
+        )
+        SettingsActionItem(
+            title = stringResource(R.string.user_agreement),
+            iconRes = R.drawable.ic_chevron_right,
+            onClick = {},
+        )
     }
 }
