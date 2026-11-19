@@ -7,6 +7,13 @@
     <string name="share_app">Поделиться приложением</string>
     <string name="write_to_developers">Написать разработчикам</string>
     <string name="user_agreement">Пользовательское соглашение</string>
+    <string name="share_app_message">Привет! Делюсь приложением Playlist Maker для поиска музыки и создания плейлистов: https://practicum.yandex.ru/android-developer/</string>
+    <string name="share_chooser_title">Поделиться приложением</string>
+    <string name="support_email">kirill.tarasov.bebebe@yandex.ru</string>
+    <string name="support_subject">Сообщение разработчикам и разработчицам приложения Playlist Maker</string>
+    <string name="support_body">Спасибо разработчикам и разработчицам за крутое приложение!</string>
+    <string name="user_agreement_url">https://yandex.ru/legal/practicum_offer/</string>
+    <string name="no_app_for_action">Не найдено приложение, которое может выполнить действие</string>
     <string name="back">Назад</string>
     <string name="search_placeholder">Поиск</string>
     <string name="clear_query">Очистить поисковый запрос</string>
