@@ -10,11 +10,13 @@ import com.tacomo.playlist_maker_android_tarasovkirill.R
 import com.tacomo.playlist_maker_android_tarasovkirill.ui.common.PlaceholderScreen
 import com.tacomo.playlist_maker_android_tarasovkirill.ui.main.MainScreen
 import com.tacomo.playlist_maker_android_tarasovkirill.ui.search.SearchScreen
+import com.tacomo.playlist_maker_android_tarasovkirill.ui.search.SearchViewModel
 import com.tacomo.playlist_maker_android_tarasovkirill.ui.settings.SettingsScreen
 
 @Composable
 fun PlaylistHost(
     navController: NavHostController,
+    searchViewModel: SearchViewModel,
     modifier: Modifier = Modifier,
 ) {
     fun navigateTo(screen: Screen) {
@@ -39,7 +41,10 @@ fun PlaylistHost(
             )
         }
         composable(Screen.SEARCH.route) {
-            SearchScreen(onBackClick = ::navigateBack)
+            SearchScreen(
+                onBackClick = ::navigateBack,
+                viewModel = searchViewModel,
+            )
         }
         composable(Screen.SETTINGS.route) {
             SettingsScreen(onBackClick = ::navigateBack)
