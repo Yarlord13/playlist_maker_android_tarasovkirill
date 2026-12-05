@@ -10,12 +10,14 @@ import androidx.compose.foundation.layout.windowInsetsPadding
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
+import com.tacomo.playlist_maker_android_tarasovkirill.ui.theme.SystemBarsAppearance
 
 @Composable
 fun ScreenScaffold(
     modifier: Modifier = Modifier,
     content: @Composable ColumnScope.() -> Unit,
 ) {
+    SystemBarsAppearance(darkStatusBarIcons = true)
     Column(
         modifier = modifier
             .fillMaxSize()
