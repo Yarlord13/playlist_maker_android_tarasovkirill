@@ -23,20 +23,27 @@ private val LightColorScheme = lightColorScheme(
 
 @Composable
 fun PlaylistTheme(content: @Composable () -> Unit) {
-    val view = LocalView.current
-    if (!view.isInEditMode) {
-        SideEffect {
-            val window = (view.context as? Activity)?.window ?: return@SideEffect
-            WindowCompat.getInsetsController(window, view).apply {
-                isAppearanceLightStatusBars = true
-                isAppearanceLightNavigationBars = true
-            }
-        }
-    }
-
     MaterialTheme(
         colorScheme = LightColorScheme,
         typography = PlaylistTypography,
         content = content,
     )
+}
+
+/**
+ * Управляет цветом значков системных панелей: на синей шапке главного экрана они светлые,
+ * на белых экранах — тёмные.
+ */
+@Composable
+fun SystemBarsAppearance(darkStatusBarIcons: Boolean) {
+    val view = LocalView.current
+    if (!view.isInEditMode) {
+        SideEffect {
+            val window = (view.context as? Activity)?.window ?: return@SideEffect
+            WindowCompat.getInsetsController(window, view).apply {
+                isAppearanceLightStatusBars = darkStatusBarIcons
+                isAppearanceLightNavigationBars = true
+            }
+        }
+    }
 }

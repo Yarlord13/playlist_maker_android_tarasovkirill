@@ -19,4 +19,7 @@
     <string name="clear_query">Очистить поисковый запрос</string>
     <string name="playlists_stub">Здесь появятся ваши плейлисты</string>
     <string name="favorites_stub">Здесь появятся избранные треки</string>
+    <string name="nothing_found">Ничего не нашлось</string>
+    <string name="connection_error_title">Проблемы со связью</string>
+    <string name="connection_error_message">Загрузка не удалась. Проверьте подключение к интернету</string>
 </resources>

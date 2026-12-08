@@ -28,6 +28,7 @@ import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import com.tacomo.playlist_maker_android_tarasovkirill.R
 import com.tacomo.playlist_maker_android_tarasovkirill.ui.theme.PlaylistTheme
+import com.tacomo.playlist_maker_android_tarasovkirill.ui.theme.SystemBarsAppearance
 
 @Composable
 fun MainScreen(
@@ -37,6 +38,7 @@ fun MainScreen(
     onSettingsClick: () -> Unit,
     modifier: Modifier = Modifier,
 ) {
+    SystemBarsAppearance(darkStatusBarIcons = false)
     Column(
         modifier = modifier
             .fillMaxSize()
